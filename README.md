@@ -15,10 +15,10 @@
 
 ### 🧠 About Me
 
-I am a dual-degree student pursuing an **MSc in Artificial Intelligence** at UQAC (Canada) and a **Master of Engineering in Computer Science** at Télécom Saint-Étienne (France). Coming from an intensive mathematics and physics background (Classes Préparatoires MPSI/PSI & Lycée Henri-IV), my core lies in **Applied Machine Learning, NLP, Agentic Systems, and Health Data Science**.
+I am a dual-degree student pursuing an **MSc in Artificial Intelligence** at UQAC (Canada) and a **Master of Engineering in Computer Science** at Télécom Saint-Étienne (France). Coming from an intensive mathematics and physics background (Classes Préparatoires MPSI/PSI), my core lies in **Applied Machine Learning, NLP, Agentic Systems, and Data Science**.
 
 * 🎓 **Current focus:** Advanced AI architectures, RAG systems, Model Context Protocol (MCP), and privacy-preserving machine learning.
-* 🎯 **Looking for:** A 6-month Research & Development (R&D) Internship in Artificial Intelligence starting in **late 2026 / early 2027**.
+* 🎯 **Looking for:** A 6-month Internship in Artificial Intelligence starting in **Fall 2026**.
 * 📫 **How to reach me:** [arnoldb2016@gmail.com](mailto:arnoldb2016@gmail.com)
 
 ---
