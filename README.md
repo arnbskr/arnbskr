@@ -8,9 +8,6 @@
     <a href="mailto:arnoldb2016@gmail.com">
       <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="http://arnold.baskar.free.fr" target="_blank">
-      <img src="https://img.shields.io/badge/-Portfolio-06b6d4?style=for-the-badge&logo=Web&logoColor=white" alt="Portfolio" />
-    </a>
   </p>
 </div>
 
@@ -18,28 +15,28 @@
 
 ### 🧠 About Me
 
-I am a dual-degree student pursuing an **MSc in Artificial Intelligence** at UQAC (Canada) and a **Master of Engineering in Computer Science** at Télécom Saint-Étienne (France). Coming from an intensive mathematics and physics background (Classes Préparatoires MPSI/PSI & Lycée Henri-IV), my academic core lies in **Machine Learning and High-Performance Software Engineering**.
+I am a dual-degree student pursuing an **MSc in Artificial Intelligence** at UQAC (Canada) and a **Master of Engineering in Computer Science** at Télécom Saint-Étienne (France). Coming from an intensive mathematics and physics background (Classes Préparatoires MPSI/PSI & Lycée Henri-IV), my core lies in **Applied Machine Learning, NLP, Agentic Systems, and Health Data Science**.
 
-Driven by a strong personal interest in financial markets, I am actively applying my technical background to **Quantitative Finance** through self-study and practical projects. My current focus is on building low-latency C++ systems and applying Deep Learning / Reinforcement Learning to market data.
-
-* 🎓 **Currently learning:** Advanced Stochastic Calculus, Options Pricing (Black-Scholes framework), and C++ Memory Optimization.
-* 🎯 **Looking for:** A 6-month Quantitative Research / Machine Learning Engineering Internship starting in **September 2026**.
+* 🎓 **Current focus:** Advanced AI architectures, RAG systems, Model Context Protocol (MCP), and privacy-preserving machine learning.
+* 🎯 **Looking for:** A 6-month Research & Development (R&D) Internship in Artificial Intelligence starting in **late 2026 / early 2027**.
 * 📫 **How to reach me:** [arnoldb2016@gmail.com](mailto:arnoldb2016@gmail.com)
 
 ---
 
 ### 💻 Core Tech Stack
 
-**Quantitative & AI Research:**
+**AI & Research:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-**High-Performance Engineering & Backend:**
+**Software Engineering & Backend:**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
@@ -51,15 +48,13 @@ Driven by a strong personal interest in financial markets, I am actively applyin
 
 ---
 
-### 🚀 Featured Engineering & Research Projects
+### 🚀 Featured Research & Engineering Projects
 
-* ⚡ **[Low Latency Deep Learning Inference Engine](#)**
-    *Designed and developed a C++ inference engine from scratch to replace classical stochastic methods (Monte-Carlo) with a pre-trained Deep Neural Network for derivatives pricing. Heavy focus on memory optimization and bypassing Python framework overhead.*
-* 📈 **[Automated Trading Agent (DQN)](#)**
-    *Implemented a Deep Q-Network (Reinforcement Learning) environment from scratch to optimize trading strategies. Backtested on AAPL historical time-series data using Yahoo Finance.*
-* 📰 **[Multimodal Algorithmic Trading System](#)**
-    *Developed a Python algorithm correlating technical market indicators with fundamental analysis through NLP (Sentence-BERT sentiment analysis on live news and Twitter streams).*
+* 🩺 **[ICU Trajectory RAG Assistant](#)**
+  * *Designed and developed a multi-agent decision support system (LangGraph) and a Model Context Protocol (MCP) server to analyze clinical time-series from the MIMIC database with strict grounding validation.*
+* 🔒 **[medAIxHE -- Privacy-Preserving ML](#)**
+  * *Explored Homomorphic Encryption (CKKS scheme via TenSEAL) to prototype secure Deep Learning inference on sensitive health data under strict hospital constraints.*
 * 🛡️ **[LLM & GenAI for Cyberattack Detection](#)**
-    *Applied research project (in partnership with ReachFive) combining LLaMA 3, LogBERT, and Reinforcement Learning for real-time anomaly detection in server logs.*
+  * *Applied research project (in partnership with ReachFive) combining LLaMA 3 fine-tuning and LogBERT for real-time anomaly and attack detection on unstructured server logs.*
 * 👤 **[Facial Recognition via Eigenfaces (PCA)](#)**
-    *Algorithmic implementation of Principal Component Analysis and SVD to create an orthonormal basis of eigenvectors for biometric classification.*
+  * *Algorithmic implementation of Principal Component Analysis and SVD to build an orthonormal basis of eigenvectors for biometric classification.*
